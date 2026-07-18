@@ -1,0 +1,1 @@
+print("Hello, Pretty Muscle!")

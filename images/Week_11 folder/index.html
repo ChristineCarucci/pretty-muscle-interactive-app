@@ -1,0 +1,523 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pretty Muscle | Week 11</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #faf8fc;
+      color: #39313e;
+      line-height: 1.6;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 55px 20px;
+      background: linear-gradient(135deg, #eee5f5, #ffffff);
+    }
+
+    .eyebrow {
+      letter-spacing: 4px;
+      color: #8d70a5;
+      font-size: 13px;
+      font-weight: bold;
+    }
+
+    .hero h1 {
+      color: #76558d;
+      font-size: 48px;
+      margin: 8px 0;
+    }
+
+    .hero h2 {
+      font-size: 22px;
+      font-weight: normal;
+    }
+
+    .container {
+      max-width: 950px;
+      margin: auto;
+      padding: 25px 18px;
+    }
+
+    .day-nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 35px;
+    }
+
+    .day-nav a {
+      text-decoration: none;
+      color: #76558d;
+      border: 1px solid #cdb9dc;
+      border-radius: 25px;
+      padding: 8px 15px;
+      font-size: 14px;
+    }
+
+    .day-nav a:hover {
+      background: #76558d;
+      color: white;
+    }
+
+    .workout-day {
+      background: white;
+      padding: 28px;
+      margin: 25px 0;
+      border-radius: 16px;
+      box-shadow: 0 4px 18px rgba(70, 45, 85, 0.07);
+    }
+
+    .day-label {
+      color: #9879ae;
+      font-size: 13px;
+      font-weight: bold;
+      letter-spacing: 2px;
+    }
+
+    .workout-day h2 {
+      color: #76558d;
+      margin-top: 0;
+    }
+
+    .exercise-card {
+      border: 1px solid #eee7f2;
+      border-radius: 12px;
+      padding: 20px;
+      margin: 18px 0;
+      background: #fff;
+    }
+
+    .exercise-card h3 {
+      color: #76558d;
+      margin-top: 5px;
+    }
+
+    .exercise-image {
+      width: 100%;
+      max-width: 340px;
+      max-height: 260px;
+      object-fit: cover;
+      border-radius: 10px;
+      display: block;
+      margin: 10px auto 18px;
+    }
+
+    .warmup {
+      background: #f7f1fa;
+      padding: 18px;
+      border-radius: 12px;
+      margin: 20px 0;
+    }
+
+    .warmup h3 {
+      color: #76558d;
+      margin-top: 0;
+    }
+
+    .cardio {
+      background: #f3edf7;
+      padding: 15px;
+      border-radius: 10px;
+      margin-top: 20px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 35px 15px;
+      color: #76558d;
+    }
+
+    @media (max-width: 600px) {
+      .hero h1 {
+        font-size: 38px;
+      }
+
+      .workout-day {
+        padding: 18px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header class="hero">
+  <p class="eyebrow">PRETTY MUSCLE METHOD</p>
+  <h1>Week 11</h1>
+  <h2>Phase III — Refine</h2>
+  <p>Build strength. Challenge yourself. Move with purpose.</p>
+</header>
+
+<main class="container">
+
+<nav class="day-nav">
+  <a href="#day1">Day 1</a>
+  <a href="#day2">Day 2</a>
+  <a href="#day3">Day 3</a>
+  <a href="#day4">Day 4</a>
+  <a href="#day5">Day 5</a>
+  <a href="#day6">Day 6</a>
+  <a href="#day7">Day 7</a>
+</nav>
+
+<!-- DAY 1 -->
+<section class="workout-day" id="day1">
+  <p class="day-label">DAY 1</p>
+  <h2>Upper Body</h2>
+
+  <div class="warmup">
+    <h3>Warm-Up</h3>
+    <ul>
+      <li>10 pushups</li>
+      <li>10 incline pushups (feet on bench)</li>
+    </ul>
+  </div>
+
+  <article class="exercise-card">
+    <h3>Straight Arm Pulldown</h3>
+    <p>3 sets</p>
+    <ul>
+      <li>Set 1: 10 reps</li>
+      <li>Set 2: 12 reps</li>
+      <li>Set 3: 12 reps</li>
+    </ul>
+  </article>
+
+  <article class="exercise-card">
+    <h3>Cable Lat Raise with Straight Bar</h3>
+    <p>3 sets</p>
+    <ul>
+      <li>Set 1: 10 reps</li>
+      <li>Set 2: 12 reps</li>
+      <li>Set 3: 12 reps</li>
+    </ul>
+  </article>
+
+  <article class="exercise-card">
+    <img class="exercise-image"
+      src="Images/seated cable row.jpg"
+      alt="Seated Cable Row">
+    <h3>Seated Cable Rows</h3>
+    <p>3 sets</p>
+    <ul>
+      <li>Set 1: 10 reps</li>
+      <li>Set 2: 10 reps — increase weight</li>
+      <li>Set 3: 12 reps — increase weight</li>
+    </ul>
+  </article>
+
+  <article class="exercise-card">
+    <img class="exercise-image"
+      src="Images/Rear_Delt_Machine_Thumbnail.png"
+      alt="Rear Pec Deck">
+    <h3>Rear Pec Deck</h3>
+    <p>3 sets</p>
+    <ul>
+      <li>Set 1: 10 reps</li>
+      <li>Set 2: 12 reps</li>
+      <li>Set 3: 12 reps</li>
+    </ul>
+  </article>
+
+  <article class="exercise-card">
+    <h3>Hyper-Extensions</h3>
+    <p>20 reps</p>
+  </article>
+
+  <p class="cardio"><strong>Cardio:</strong> 20 minutes stairs.</p>
+</section>
+
+<!-- DAY 2 -->
+<section class="workout-day" id="day2">
+  <p class="day-label">DAY 2</p>
+  <h2>Lower Body</h2>
+
+  <div class="warmup">
+    <h3>Warm-Up</h3>
+    <p>Step-Ups — 20 reps each side.</p>
+  </div>
+
+  <article class="exercise-card">
+    <img class="exercise-image"
+      src="Images/hip_thrust_machine_thumbnail.jpg"
+      alt="Hip Thrust Machine">
+    <h3>Hip Thrust Machine or Barbell</h3>
+    <p>Your choice — 4 sets.</p>
+    <ul>
+      <li>Set 1: 10 reps</li>
+      <li>Set 2: 12 reps</li>
+      <li>Set 3: 15 reps</li>
+      <li>Set 4: 15 reps</li>
+    </ul>
+  </article>
+
+  <article class="exercise-card">
+    <img class="exercise-image"
+      src="Images/suitcase_squat_thumbnail.jpg"
+      alt="Suitcase Squat">
+    <h3>Suitcase Squats</h3>
+    <p>4 sets</p>
+    <ul>
+      <li>Set 1: 10 reps</li>
+      <li>Set 2: 10 reps</li>
+      <li>Set 3: 12 reps</li>
+      <li>Set 4: 12 reps</li>
+    </ul>
+  </article>
+
+  <article class="exercise-card">
+    <img class="exercise-image"
+      src="Images/single_leg_press_thumbnail_notext.jpg"
+      alt="Single Leg Leg Press">
+    <h3>Single-Leg Leg Press</h3>
+    <p>4 sets</p>
+    <ul>
+      <li>Set 1: 10 reps</li>
+      <li>Set 2: 12 reps</li>
+      <li>Set 3: 15 reps</li>
+      <li>Set 4: 15 reps</li>
+    </ul>
+  </article>
+
+  <article class="exercise-card">
+    <img class="exercise-image"
+      src="Images/barbell_deadlift_thumbnail.jpg"
+      alt="Barbell Deadlift">
+    <h3>Barbell Deadlifts</h3>
+    <p>3 sets</p>
+    <p>Dip your hips, keep your shoulders slightly over the bar, and push up from your heels. Keep your neck relaxed and neutral.</p>
+    <ul>
+      <li>Set 1: 10 reps</li>
+      <li>Set 2: 12 reps</li>
+      <li>Set 3: 12 reps</li>
+    </ul>
+  </article>
+
+  <p class="cardio"><strong>Cardio:</strong> 20-minute walk/jog intervals.</p>
+</section>
+
+<!-- DAY 3 -->
+<section class="workout-day" id="day3">
+  <p class="day-label">DAY 3</p>
+  <h2>Active Recovery / Core</h2>
+
+  <p class="cardio"><strong>Cardio:</strong> 30 minutes elliptical.</p>
+
+  <h3>Core Circuit — 3 Rounds</h3>
+
+  <article class="exercise-card">
+    <h3>Dead Bugs</h3>
+    <p>10 reps each side.</p>
+  </article>
+
+  <article class="exercise-card">
+    <h3>Leg Raises</h3>
+    <p>10 reps.</p>
+  </article>
+
+  <article class="exercise-card">
+    <h3>Plank</h3>
+    <p>60-second hold.</p>
+  </article>
+</section>
+
+<!-- DAY 4 -->
+<section class="workout-day" id="day4">
+  <p class="day-label">DAY 4</p>
+  <h2>Upper Body — Push / Pull</h2>
+
+  <div class="warmup">
+    <h3>Warm-Up</h3>
+    <ul>
+      <li>Shoulder rolls forward — 10 reps</li>
+      <li>Shoulder rolls reverse — 10 reps</li>
+      <li>10 small arm circles forward</li>
+      <li>10 small arm circles reverse</li>
+      <li>10 large arm circles forward</li>
+      <li>10 small arm circles reverse</li>
+    </ul>
+  </div>
+
+  <article class="exercise-card">
+    <img class="exercise-image"
+      src="Images/seated cable row.jpg"
+      alt="Seated Cable Row">
+    <h3>Seated Cable Row</h3>
+    <p>Change grip each set: close grip / wide grip.</p>
+    <ul>
+      <li>Set 1: 10 reps — close grip</li>
+      <li>Set 2: 10 reps — wide grip</li>
+      <li>Set 3: 8 reps — close grip</li>
+      <li>Set 4: 8 reps — wide grip</li>
+    </ul>
+  </article>
+
+  <article class="exercise-card">
+    <img class="exercise-image"
+      src="Images/Chest Press Kauai Gym thumbnail.jpg"
+      alt="Seated Chest Press">
+    <h3>Seated Chest Press</h3>
+    <p>4 sets</p>
+    <ul>
+      <li>Set 1: 10 reps</li>
+      <li>Set 2: 10 reps</li>
+      <li>Set 3: 8 reps</li>
+      <li>Set 4: 12 reps</li>
+    </ul>
+  </article>
+
+  <article class="exercise-card">
+    <img class="exercise-image"
+      src="Images/Rear_Delt_Machine_Thumbnail.png"
+      alt="Rear Pec Deck">
+    <h3>Rear Pec Deck</h3>
+    <p>3 sets</p>
+    <ul>
+      <li>Set 1: 12 reps</li>
+      <li>Set 2: 10 reps</li>
+      <li>Set 3: 8 reps</li>
+    </ul>
+  </article>
+
+  <article class="exercise-card">
+    <img class="exercise-image"
+      src="Images/lat_pulldown_thumbnail_side_by_side.jpg"
+      alt="Lat Pulldown">
+    <h3>Lat Pull Downs</h3>
+    <p>4 sets</p>
+    <ul>
+      <li>Set 1: 12 reps</li>
+      <li>Set 2: 10 reps</li>
+      <li>Set 3: 8 reps</li>
+      <li>Set 4: 12 reps</li>
+    </ul>
+  </article>
+
+  <article class="exercise-card">
+    <img class="exercise-image"
+      src="Images/tricep rope pushdown_thumbnail.jpg"
+      alt="Triceps Cable Rope Pushdown">
+    <h3>Triceps Cable Rope Push-Downs</h3>
+    <p>3 sets</p>
+    <ul>
+      <li>Set 1: 15 reps</li>
+      <li>Set 2: 15 reps</li>
+      <li>Set 3: 12 reps</li>
+    </ul>
+  </article>
+
+  <p class="cardio"><strong>Cardio:</strong> 30 minutes cardio walk/jog intervals.</p>
+</section>
+
+<!-- DAY 5 -->
+<section class="workout-day" id="day5">
+  <p class="day-label">DAY 5</p>
+  <h2>Cardio & Core</h2>
+
+  <p class="cardio"><strong>Cardio:</strong> 30 minutes — your choice.</p>
+
+  <h3>Core Circuit</h3>
+
+  <article class="exercise-card">
+    <h3>Crunches</h3>
+    <p>30 reps.</p>
+  </article>
+
+  <article class="exercise-card">
+    <h3>Stability Ball Curls</h3>
+    <p>20 reps.</p>
+  </article>
+
+  <article class="exercise-card">
+    <h3>Leg Raises</h3>
+    <p>10 reps.</p>
+  </article>
+
+  <article class="exercise-card">
+    <h3>Plank</h3>
+    <p>60-second hold.</p>
+  </article>
+</section>
+
+<!-- DAY 6 -->
+<section class="workout-day" id="day6">
+  <p class="day-label">DAY 6</p>
+  <h2>Lower Body</h2>
+
+  <div class="warmup">
+    <h3>Warm-Up</h3>
+    <ul>
+      <li>2 rounds of 10 air squats</li>
+      <li>10 sumo squats each round</li>
+      <li>Walking lunges with dumbbell or barbell</li>
+    </ul>
+  </div>
+
+  <article class="exercise-card">
+    <img class="exercise-image"
+      src="Images/leg_press_thumbnail_simple.jpg"
+      alt="Leg Press">
+    <h3>Leg Press</h3>
+    <p>5 sets</p>
+    <ul>
+      <li>Set 1: 20 reps — warm-up</li>
+      <li>Set 2: 15 reps</li>
+      <li>Set 3: 12 reps — 3-second pause during lowering phase</li>
+      <li>Set 4: 12 reps — 3-second pause during lowering phase</li>
+      <li>Set 5: 10 reps — increase weight, 4-second pause</li>
+    </ul>
+  </article>
+
+  <article class="exercise-card">
+    <h3>Single-Leg Leg Extension</h3>
+    <p>Pause at the top for 3 seconds.</p>
+    <p>3 sets</p>
+    <ul>
+      <li>Set 1: 8 reps</li>
+      <li>Set 2: 10 reps</li>
+      <li>Set 3: 10 reps</li>
+    </ul>
+  </article>
+
+  <article class="exercise-card">
+    <h3>Barbell Squats</h3>
+    <p>Increase weight each set.</p>
+    <ul>
+      <li>Set 1: 10 reps</li>
+      <li>Set 2: 10 reps</li>
+      <li>Set 3: 8 reps</li>
+    </ul>
+  </article>
+
+  <p class="cardio"><strong>Cardio:</strong> 20 minutes stairs.</p>
+</section>
+
+<!-- DAY 7 -->
+<section class="workout-day" id="day7">
+  <p class="day-label">DAY 7</p>
+  <h2>Rest & Recovery</h2>
+  <p>Take time to recover, recharge, and prepare for the final week of training.</p>
+</section>
+
+</main>
+
+<footer>
+  <h2>PRETTY MUSCLE</h2>
+  <p>Train with intention. Build strength. Feel confident.</p>
+</footer>
+
+</body>
+</html>

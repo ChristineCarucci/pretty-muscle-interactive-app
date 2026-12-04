@@ -1,0 +1,160 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 30px 20px;
+    line-height: 1.6;
+    background-color: #fff7fb;
+    color: #333;
+}
+
+h1 {
+    text-align: center;
+    font-size: 48px;
+    margin-bottom: 5px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+h2 {
+    color: #b04a7c;
+}
+
+h3 {
+    color: #7d3157;
+    margin-top: 30px;
+}
+
+a {
+    color: #b04a7c;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+section {
+    margin-top: 40px;
+    padding: 25px;
+    background-color: white;
+    border-radius: 12px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+ul li {
+    margin: 12px 0;
+}
+
+ul li a {
+    display: block;
+    padding: 16px 20px;
+    background-color: white;
+    border: 1px solid #e8c4d5;
+    border-radius: 12px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+ul li a:hover {
+    transform: translateY(-2px);
+    background-color: #fff0f6;
+    box-shadow: 0 4px 12px rgba(176, 74, 124, 0.15);
+}
+
+.exercise-card {
+    margin: 20px 0;
+    padding: 20px;
+    background-color: #fff;
+    border: 1px solid #ead2df;
+    border-radius: 16px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+}
+
+.exercise-card h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.exercise-card p {
+    margin: 6px 0;
+}
+.exercise-image {
+    width: 100%;
+    max-width: 350px;
+    display: block;
+    margin: 0 auto 20px;
+    border-radius: 12px;
+}
+.workout-header {
+    text-align: center;
+    margin: 40px 0 25px;
+    padding: 25px 15px;
+    background-color: #fff0f6;
+    border-radius: 16px;
+}
+
+.workout-header h2 {
+    margin: 0;
+    font-size: 30px;
+}
+
+.workout-header p {
+    margin: 8px 0 0;
+    color: #666;
+}
+.back-to-week {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 10px 16px;
+    border-radius: 10px;
+    background-color: #fff0f6;
+    color: #b04a7c;
+    font-weight: bold;
+}
+
+.back-to-week:hover {
+    background-color: #f8dce9;
+}
+
+.complete-button {
+    margin-top: 15px;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 10px;
+    background-color: #b04a7c;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.complete-button.completed {
+    background-color: #6f9b78;
+}
+.congratulations {
+    font-size: 34px;
+    font-weight: 800;
+    text-align: center;
+    color: #d94f8a;
+    letter-spacing: 1px;
+    text-shadow: 0 3px 10px rgba(217, 79, 138, 0.25);
+    margin-bottom: 12px;
+}
+.congratulations + p {
+    text-align: center;
+    font-size: 18px;
+    color: #555;
+    margin-top: 0;
+}
+.exercise-card img {
+    width: 100%;
+    max-width: 100%;
+    height: 220px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto 15px;
+}
